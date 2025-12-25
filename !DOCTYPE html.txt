@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Anbys Steak n Grill</title>
+</head>
+<body>
+  <h1>The Anbys Steak n Grill</h1>
+  <p>Website sedang disiapkan.</p>
+</body>
+</html>
